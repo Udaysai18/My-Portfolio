@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Bangalore technology salary benchmarks</title>
+  <desc id="desc">Notebook-reported average CTC for Product Managers and Unicorn companies. Each row is a separate grouping and is not a direct role-to-company comparison.</desc>
+  <rect width="720" height="400" fill="#0b1521"/>
+  <text x="36" y="48" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="22" font-weight="700">Reported salary benchmarks</text>
+  <text x="36" y="74" fill="#9aabbb" font-family="Arial, sans-serif" font-size="13">Average current CTC · LPA · values quoted by the notebook</text>
+  <text x="36" y="132" fill="#dce6ef" font-family="Arial, sans-serif" font-size="15" font-weight="700">Highest-paying role</text>
+  <text x="36" y="154" fill="#9aabbb" font-family="Arial, sans-serif" font-size="13">Product Manager (PM)</text>
+  <rect x="250" y="117" width="390" height="34" rx="8" fill="#17283a"/>
+  <rect x="250" y="117" width="355" height="34" rx="8" fill="#37d7c0"/>
+  <text x="615" y="140" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="16" font-weight="700">₹36.41</text>
+  <text x="36" y="222" fill="#dce6ef" font-family="Arial, sans-serif" font-size="15" font-weight="700">Highest-paying company type</text>
+  <text x="36" y="244" fill="#9aabbb" font-family="Arial, sans-serif" font-size="13">Unicorn</text>
+  <rect x="250" y="207" width="390" height="34" rx="8" fill="#17283a"/>
+  <rect x="250" y="207" width="291" height="34" rx="8" fill="#a884ff"/>
+  <text x="551" y="230" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="16" font-weight="700">₹29.86</text>
+  <line x1="36" y1="282" x2="684" y2="282" stroke="#26394c"/>
+  <rect x="36" y="306" width="16" height="16" rx="4" fill="#37d7c0"/>
+  <text x="62" y="319" fill="#b9c8d5" font-family="Arial, sans-serif" font-size="13">Role-level average</text>
+  <rect x="245" y="306" width="16" height="16" rx="4" fill="#a884ff"/>
+  <text x="271" y="319" fill="#b9c8d5" font-family="Arial, sans-serif" font-size="13">Company-type average</text>
+  <text x="36" y="365" fill="#ffd08a" font-family="Arial, sans-serif" font-size="12">Separate groupings; not a head-to-head comparison. Verify against source CSV.</text>
+</svg>

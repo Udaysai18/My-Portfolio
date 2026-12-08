@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img"><rect width="800" height="450" fill="#fff"/>
+<text x="400" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#172033">Average Used-Car Price by Transmission</text>
+<text x="400" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#5b6472">CarDekho cleaned data; record counts shown below</text>
+<line x1="78" y1="90" x2="758" y2="90" stroke="#e6eaf0"/>
+<text x="68" y="94" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#667085">INR 15.8L</text>
+<line x1="78" y1="151.25" x2="758" y2="151.25" stroke="#e6eaf0"/>
+<text x="68" y="155.25" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#667085">INR 11.8L</text>
+<line x1="78" y1="212.5" x2="758" y2="212.5" stroke="#e6eaf0"/>
+<text x="68" y="216.5" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#667085">INR 7.9L</text>
+<line x1="78" y1="273.75" x2="758" y2="273.75" stroke="#e6eaf0"/>
+<text x="68" y="277.75" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#667085">INR 3.9L</text>
+<line x1="78" y1="335" x2="758" y2="335" stroke="#e6eaf0"/>
+<text x="68" y="339" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#667085">INR 0L</text>
+<rect x="207" y="90" width="82" height="245" rx="8" fill="#24a9d3"/>
+<text x="248" y="81" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">INR 15.78L</text>
+<text x="248" y="359" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#344054">Automatic</text>
+<text x="248" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#7c8798">n=3184</text>
+<rect x="547" y="247.204872698065" width="82" height="87.7951273019349" rx="8" fill="#24a9d3"/>
+<text x="588" y="238.204872698065" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">INR 5.65L</text>
+<text x="588" y="359" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#344054">Manual</text>
+<text x="588" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#7c8798">n=12220</text>
+<text transform="translate(20 220) rotate(-90)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#344054">Average selling price (INR)</text></svg>

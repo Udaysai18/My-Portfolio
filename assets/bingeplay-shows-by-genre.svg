@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">BingePlay shows by category</title>
+  <desc id="desc">Counts across the 100 show records: Drama 25, Thriller 21, Romance 14, Comedy 11, Kids 9, Reality 8, Action 6, and Documentary 6.</desc>
+  <rect width="720" height="400" fill="#0b1521"/>
+  <text x="28" y="36" fill="#f3f7fb" font-family="Arial,sans-serif" font-size="22" font-weight="700">Shows by content category</text>
+  <text x="28" y="57" fill="#9aabbb" font-family="Arial,sans-serif" font-size="11">Calculated category counts · 100 show records</text>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#cbd7e2">
+    <text x="28" y="99">Drama</text><rect x="150" y="83" width="390" height="20" rx="5" fill="#37d7c0"/><text x="550" y="99">25</text>
+    <text x="28" y="137">Thriller</text><rect x="150" y="121" width="328" height="20" rx="5" fill="#55b5e7"/><text x="488" y="137">21</text>
+    <text x="28" y="175">Romance</text><rect x="150" y="159" width="218" height="20" rx="5" fill="#a884ff"/><text x="378" y="175">14</text>
+    <text x="28" y="213">Comedy</text><rect x="150" y="197" width="172" height="20" rx="5" fill="#f5b84b"/><text x="332" y="213">11</text>
+    <text x="28" y="251">Kids</text><rect x="150" y="235" width="140" height="20" rx="5" fill="#fb7185"/><text x="300" y="251">9</text>
+    <text x="28" y="289">Reality</text><rect x="150" y="273" width="125" height="20" rx="5" fill="#37d7c0" fill-opacity=".72"/><text x="285" y="289">8</text>
+    <text x="28" y="327">Action</text><rect x="150" y="311" width="94" height="20" rx="5" fill="#55b5e7" fill-opacity=".8"/><text x="254" y="327">6</text>
+    <text x="28" y="365">Documentary</text><rect x="150" y="349" width="94" height="20" rx="5" fill="#a884ff" fill-opacity=".82"/><text x="254" y="365">6</text>
+  </g>
+</svg>

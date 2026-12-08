@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uday Sai Anichinni | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio landing page for Uday Sai Anichinni, Computer Science Student, Software Developer, and Data Analyst."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=5" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar" id="top">
+        <div class="brand" aria-label="Uday Sai Anichinni">Uday Sai Anichinni<span class="dot">.</span></div>
+        
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about">About Myself</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+        </nav>
+
+        <div class="header-contact">
+          <a class="email-pill" href="mailto:udaysaianichinni@gmail.com">
+            <span class="mail-icon" aria-hidden="true">↗</span>
+            <span>udaysaianichinni@gmail.com</span>
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="about">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>Available for Software &amp; Data Roles</span>
+          </div>
+
+          <h1>Uday Sai Anichinni</h1>
+
+          <p class="role-line">
+            Computer Science Student <span class="bullet">•</span> Software Developer <span class="bullet">•</span>
+            Data Analyst
+          </p>
+
+          <p class="tagline">I build software and turn data into decisions.</p>
+
+          <p class="intro">
+            Computer Science student working across software development and data analytics. I care about clear
+            implementation, reproducible analysis, and useful applications that people can actually use.
+          </p>
+
+          <div class="contact-row">
+            <div class="contact-label">Contact</div>
+            <div class="contact-actions">
+              <a class="action-box primary" href="mailto:udaysaianichinni@gmail.com">
+                <span class="icon">↗</span>
+                <span>udaysaianichinni@gmail.com</span>
+              </a>
+              <a class="action-box" href="tel:+917893842903">
+                <span class="icon">#</span>
+                <span>7893842903</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="focus" id="focus">
+          <div class="section-label">Core disciplines</div>
+          <div class="focus-grid">
+            <article class="focus-card" data-reveal>
+              <div class="card-header">
+                <div class="symbol" aria-hidden="true">01</div>
+                <h2>Software Development</h2>
+                <a href="#software-projects" data-project-filter="software" aria-label="View software development projects">View Projects <span>→</span></a>
+              </div>
+              <p>
+                Building responsive web applications with practical frontend, client-side, and backend components.
+              </p>
+              <div class="focus-technologies">HTML · CSS · JavaScript · Bootstrap · React JS · Node JS</div>
+            </article>
+
+            <article class="focus-card" data-reveal>
+              <div class="card-header">
+                <div class="symbol chart" aria-hidden="true">02</div>
+                <h2>Data Analytics &amp; EDA</h2>
+                <a href="#analytics-projects" data-project-filter="data-analytics" aria-label="View data analytics and EDA projects">View Projects <span>→</span></a>
+              </div>
+              <p>
+                Wrangling real-world datasets, handling missing values/outliers, and extracting actionable business
+                patterns.
+              </p>
+              <div class="focus-technologies">Python · Pandas · NumPy · Seaborn · Matplotlib</div>
+            </article>
+
+            <article class="focus-card" data-reveal>
+              <div class="card-header">
+                <div class="symbol algorithm" aria-hidden="true">03</div>
+                <h2>Data Structures &amp; Algorithms</h2>
+              </div>
+              <p>
+                Problem-solving and algorithmic optimization across essential structures, linear collections,
+                hierarchical models, and dynamic programming.
+              </p>
+              <div class="focus-technologies">
+                Java · Python · Arrays · Strings · Stack · Linked Lists · Trees · Graphs · Dynamic Programming
+              </div>
+            </article>
+
+            <article class="focus-card" data-reveal>
+              <div class="card-header">
+                <div class="symbol database" aria-hidden="true">04</div>
+                <h2>Database Management</h2>
+              </div>
+              <p>
+                Relational data query design, table schemas, transactional operations, and scalable document store
+                management.
+              </p>
+              <div class="focus-technologies">SQL*Plus · MySQL · MongoDB</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+          <div class="projects-heading">
+            <div class="projects-title">
+              <div class="section-label">Portfolio work</div>
+              <h2>Projects</h2>
+              <p>Selected software and data work.</p>
+            </div>
+            <div class="project-tabs" role="group" aria-label="Choose project category">
+              <button
+                class="project-tab"
+                type="button"
+                data-project-filter="software"
+                aria-pressed="false"
+              >
+                <span class="project-tab-icon software-tab-icon" aria-hidden="true">01</span>
+                <span>Software Development</span>
+                <span class="project-count" data-count="software">0</span>
+              </button>
+              <button
+                class="project-tab is-active"
+                type="button"
+                data-project-filter="data-analytics"
+                aria-pressed="true"
+              >
+                <span class="project-tab-icon analytics-tab-icon" aria-hidden="true">02</span>
+                <span>Data Analytics &amp; EDA</span>
+                <span class="project-count" data-count="data-analytics">6</span>
+              </button>
+            </div>
+          </div>
+          <div class="project-status" id="project-status" aria-live="polite">
+            <span id="project-status-text">
+              Displaying <strong>Data Analytics &amp; EDA</strong> projects in retail analytics, machine learning, fraud-risk analysis, salary benchmarking, conversational analytics, and streaming-platform EDA.
+            </span>
+            <span class="project-status-count" id="project-status-count">6 Projects</span>
+          </div>
+          <div class="project-showcase" id="project-showcase">
+            <article class="project-feature" id="analytics-projects" data-project-category="data-analytics">
+              <header class="project-titlebar" data-project-number="01">
+                <span class="project-title-number">1)</span>
+                <div>
+                  <span class="project-title-kicker">Project 01 · Retail analytics &amp; forecasting</span>
+                  <h2>Retail Sales Analysis &amp; Forecasting</h2>
+                </div>
+              </header>
+              <div class="project-visual-column">
+                <section class="project-highlights" aria-labelledby="project-highlights-heading">
+                  <div class="highlights-heading">
+                    <span class="highlights-icon" aria-hidden="true"></span>
+                    <div>
+                      <h3 id="project-highlights-heading">Explore the analysis</h3>
+                      <p>Saved visualizations from the cleaned retail dataset</p>
+                    </div>
+                  </div>
+
+                  <div class="notebook-chart-grid" style="--chart-count: 11" aria-label="Charts from the notebook analysis">
+                    <figure class="notebook-chart forecast-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Historical revenue and archived forecast"
+                      >
+                        <img
+                          class="project-feature-image"
+                          src="assets/retail-forecast.png"
+                          alt="Historical monthly revenue with the notebook's archived forecast from January through June 2025."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>Historical revenue and archived forecast</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Monthly revenue trend">
+                        <img src="assets/retail-monthly-revenue.png" alt="Monthly retail revenue trend across the dataset." loading="lazy" />
+                      </button>
+                      <figcaption>Monthly revenue trend</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Average revenue by month">
+                        <img src="assets/retail-monthly-seasonality.png" alt="Average revenue grouped by calendar month to show seasonality." loading="lazy" />
+                      </button>
+                      <figcaption>Monthly seasonality</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Revenue by product category">
+                        <img src="assets/retail-category-revenue.png" alt="Total revenue compared across five product categories." loading="lazy" />
+                      </button>
+                      <figcaption>Revenue by product category</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Revenue by region">
+                        <img src="assets/retail-region-revenue.png" alt="Total revenue compared across retail regions." loading="lazy" />
+                      </button>
+                      <figcaption>Revenue by region</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Revenue by customer type">
+                        <img src="assets/retail-customer-revenue.png" alt="Total revenue compared between returning and new customers." loading="lazy" />
+                      </button>
+                      <figcaption>Revenue by customer type</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Promotion revenue">
+                        <img src="assets/retail-promotion-revenue.png" alt="Revenue comparison for transactions with and without promotions." loading="lazy" />
+                      </button>
+                      <figcaption>Revenue by promotion</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Average revenue by discount range">
+                        <img src="assets/retail-discount-revenue.png" alt="Average revenue compared across four discount ranges." loading="lazy" />
+                      </button>
+                      <figcaption>Average revenue by discount range</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Store performance by revenue">
+                        <img src="assets/retail-store-revenue.png" alt="Total revenue ranking for the eight retail stores." loading="lazy" />
+                      </button>
+                      <figcaption>Store performance by revenue</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Store segmentation">
+                        <img src="assets/retail-store-segments.png" alt="Scatter plot of the eight stores grouped into three K-Means clusters." loading="lazy" />
+                      </button>
+                      <figcaption>K-Means store segmentation</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: Actual and predicted revenue">
+                        <img src="assets/retail-forecast-accuracy.png" alt="Comparison of actual and predicted revenue in the forecasting model test period." loading="lazy" />
+                      </button>
+                      <figcaption>Forecast model: actual vs. predicted</figcaption>
+                    </figure>
+                  </div>
+
+                  <aside class="analysis-workflow">
+                    <h3>How the notebook works</h3>
+                    <ol>
+                      <li><strong>Prepare</strong><span>Load, validate, and clean transaction data.</span></li>
+                      <li><strong>Explore</strong><span>Compare sales across time, products, stores, and customers.</span></li>
+                      <li><strong>Model</strong><span>Segment store performance and evaluate revenue forecasts.</span></li>
+                      <li><strong>Present</strong><span>Summarize findings with charts and an interactive dashboard.</span></li>
+                    </ol>
+                  </aside>
+
+                  <aside class="project-takeaways" aria-labelledby="project-takeaways-heading">
+                    <div class="takeaways-heading">
+                      <span class="takeaways-icon" aria-hidden="true">↗</span>
+                      <div>
+                        <h3 id="project-takeaways-heading">Project takeaways</h3>
+                        <p>What the cleaned data revealed</p>
+                      </div>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">₹8.319B</span>
+                      <p><strong>Top category</strong>Electronics generated the highest category revenue.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">₹24.640B</span>
+                      <p><strong>Returning customers</strong>Revenue exceeded the ₹16.494B from new customers.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">STR_103</span>
+                      <p><strong>Leading store</strong>Generated approximately ₹5.223B in total revenue.</p>
+                    </div>
+                    <div class="takeaway-item takeaway-caution">
+                      <span class="takeaway-value">R² −0.17</span>
+                      <p><strong>Forecast caution</strong>Refresh and validate the model before current planning.</p>
+                    </div>
+                  </aside>
+                </section>
+              </div>
+              <div class="project-feature-content">
+                <div class="project-meta">
+                  <span class="pill">Data Analytics · Forecasting</span>
+                  <span class="year">Python · Jupyter</span>
+                </div>
+                <p>
+                  Analyzed 73,000 retail transactions across eight stores and five product categories to uncover sales
+                  patterns, compare customer and promotion behavior, segment store performance, and forecast monthly
+                  revenue.
+                </p>
+                <div class="project-metrics" aria-label="Project dataset">
+                  <span><strong>73,000</strong> transactions</span>
+                  <span><strong>8</strong> stores</span>
+                  <span><strong>5</strong> categories</span>
+                </div>
+                <div class="project-tech-list">
+                  Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Statsmodels · Plotly
+                </div>
+                <section class="report-content" aria-label="Retail analytics project report">
+                  <section class="report-card summary-card" aria-labelledby="retail-summary-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon" aria-hidden="true">▤</span>
+                      <div>
+                        <span class="report-eyebrow">Project summary</span>
+                        <h3 id="retail-summary-heading">Summary</h3>
+                      </div>
+                    </div>
+                    <p>
+                      An end-to-end retail analytics and forecasting project using 73,000 transactions from eight
+                      stores. I cleaned and explored the data, compared sales patterns, grouped stores by performance,
+                      evaluated forecasting models, and presented the findings with notebook charts and an interactive
+                      dashboard.
+                    </p>
+                    <div class="summary-metrics" aria-label="Dataset overview">
+                      <span><strong>73,000</strong>transactions</span>
+                      <span><strong>8</strong>stores</span>
+                      <span><strong>2023–24</strong>date range</span>
+                    </div>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="retail-steps-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon steps-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <span class="report-eyebrow">Project process</span>
+                        <h3 id="retail-steps-heading">Next Steps — What I Did</h3>
+                      </div>
+                    </div>
+                    <section class="step-track" aria-labelledby="data-process-heading">
+                      <div class="step-track-heading">
+                        <span>01</span>
+                        <h4 id="data-process-heading">Data Preparation &amp; EDA</h4>
+                      </div>
+                      <ol class="report-steps">
+                        <li>
+                          <span class="step-number">01</span>
+                          <div><strong>Import the analysis libraries</strong><p>Set up pandas and NumPy for data work, with Matplotlib and Seaborn for exploratory charts.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">02</span>
+                          <div><strong>Read the retail transaction data</strong><p>Load <code>4877028-Retail_Sales_Data.xlsx</code> into a pandas DataFrame for analysis.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">03</span>
+                          <div><strong>Understand the dataset structure</strong><p>Inspect column names, row and column counts, data types, categorical values, and descriptive summaries.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">04</span>
+                          <div><strong>Check data quality and validity</strong><p>Review missing values, duplicate rows, numerical ranges, invalid dates, and business-rule checks for prices, quantities, discounts, stock, and ratings.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">05</span>
+                          <div><strong>Prepare dates and analysis fields</strong><p>Convert dates to datetime, derive year, month, month name, quarter, and year-month fields, and group discounts into analysis ranges.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">06</span>
+                          <div><strong>Explore distributions and relationships</strong><p>Summarize numeric and categorical fields, inspect distributions and IQR outliers, and compare revenue with units, prices, discounts, and stock.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">07</span>
+                          <div><strong>Analyze sales across business dimensions</strong><p>Aggregate revenue by time, product, store, region, customer type, promotion, and discount; examine seasonality and correlations.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">08</span>
+                          <div><strong>Visualize findings and save the cleaned data</strong><p>Create EDA charts and export the prepared transaction table as <code>Retail_Sales_Cleaned.csv</code>.</p></div>
+                        </li>
+                      </ol>
+                    </section>
+
+                    <section class="step-track" aria-labelledby="forecast-process-heading">
+                      <div class="step-track-heading">
+                        <span>02</span>
+                        <h4 id="forecast-process-heading">Revenue Forecasting &amp; Reporting</h4>
+                      </div>
+                      <ol class="report-steps">
+                        <li>
+                          <span class="step-number">01</span>
+                          <div><strong>Load the prepared transaction data</strong><p>Use the cleaned date and revenue fields as the source for the time-series analysis.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">02</span>
+                          <div><strong>Build the monthly revenue series</strong><p>Set the transaction date as the time index and sum revenue into monthly totals.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">03</span>
+                          <div><strong>Keep the time order intact</strong><p>Split the 24 monthly observations chronologically: 19 months for training and the final five months for testing.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">04</span>
+                          <div><strong>Create a time-index baseline</strong><p>Represent each month as a sequential numeric time step for the Linear Regression benchmark.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">05</span>
+                          <div><strong>Train the Linear Regression model</strong><p>Fit the baseline to the first 19 months of historical revenue without shuffling the timeline.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">06</span>
+                          <div><strong>Predict the held-out months</strong><p>Generate predictions for August–December 2024 and place them beside the observed test values.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">07</span>
+                          <div><strong>Evaluate the baseline forecast</strong><p>Calculate MAE, RMSE, and R² to measure error and test-period fit.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">08</span>
+                          <div><strong>Compare actual and predicted revenue</strong><p>Plot the test-period lines to see where the baseline misses month-to-month changes.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">09</span>
+                          <div><strong>Fit Holt’s Exponential Smoothing</strong><p>Train an additive-trend Holt model on the same 19-month training series; the notebook does not configure a seasonal component.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">10</span>
+                          <div><strong>Forecast and evaluate the same test period</strong><p>Predict the same five months and calculate MAE, RMSE, and R² using the same actual values.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">11</span>
+                          <div><strong>Compare the candidate models</strong><p>Review both models’ error metrics side by side and plot the MAE comparison.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">12</span>
+                          <div><strong>Select the model by test MAE</strong><p>Choose the model with the lower held-out mean absolute error, while keeping its other scores in context.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">13</span>
+                          <div><strong>Refit on all available history</strong><p>Train the selected approach using all 24 months and produce the notebook’s six-month forecast.</p></div>
+                        </li>
+                        <li>
+                          <span class="step-number">14</span>
+                          <div><strong>Build dashboard outputs and export results</strong><p>Prepare KPI summaries and interactive dashboard views; save dashboard data, forecast results, and store clusters as CSV files.</p></div>
+                        </li>
+                      </ol>
+                    </section>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="retail-details-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon details-icon" aria-hidden="true">⌕</span>
+                      <div>
+                        <span class="report-eyebrow">DATA · ANALYSIS · RESULTS</span>
+                        <h3 id="retail-details-heading">Project Details</h3>
+                      </div>
+                    </div>
+
+                    <h4>Dataset and scope</h4>
+                    <ul>
+                      <li>73,000 transaction records from January 2023 through December 2024.</li>
+                      <li>Eight stores, five product categories, 15 subcategories, 20 brands, and four regions.</li>
+                      <li>Data checks reported no non-positive unit prices or negative units sold, sales, or revenue.</li>
+                    </ul>
+
+                    <h4>Key analytical findings</h4>
+                    <ul>
+                      <li>Electronics had the highest category revenue at approximately ₹8.319B; category revenue was otherwise relatively balanced.</li>
+                      <li>Returning customers generated approximately ₹24.640B, compared with ₹16.494B from new customers.</li>
+                      <li>STR_103 led store revenue at approximately ₹5.223B. K-Means grouped the stores into three performance segments.</li>
+                      <li>Average revenue declined across discount ranges, from about ₹610,015 at 0–5% to ₹498,737 at 15–20%. This is an association, not proof of causation.</li>
+                      <li>Revenue was broadly stable year over year: approximately ₹20.641B in 2023 and ₹20.493B in 2024. The notebook also notes a recurring February dip.</li>
+                    </ul>
+
+                    <h4>Forecast evaluation</h4>
+                    <p>
+                      Holt’s Exponential Smoothing had lower test MAE than the Linear Regression baseline. On the
+                      five-month test period, Holt’s model recorded MAE of approximately ₹43.53M, RMSE of ₹47.86M,
+                      and R² of -0.17, indicating weak predictive performance. Its January–June 2025 forecast is
+                      historical, not a current forecast.
+                    </p>
+
+                    <h4>Recommendations and limitations</h4>
+                    <ul>
+                      <li>Investigate the practices behind top-performing stores and prioritize customer retention.</li>
+                      <li>Evaluate promotions with transaction-level comparisons and review discounts against margins; observed relationships are not causal.</li>
+                      <li>Refresh and validate the forecasting model before using it for current planning.</li>
+                      <li>The notebook needs <code>4877028-Retail_Sales_Data.xlsx</code> to run from scratch; the source dataset is not included.</li>
+                    </ul>
+                  </section>
+
+                  <section class="report-card libraries-card" aria-labelledby="retail-libraries-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon libraries-icon" aria-hidden="true">&lt;/&gt;</span>
+                      <div>
+                        <span class="report-eyebrow">GOOGLE COLAB NOTEBOOK</span>
+                        <h3 id="retail-libraries-heading">Libraries Imported in Colab</h3>
+                      </div>
+                    </div>
+                    <p>These are the libraries and modules imported in the project notebook.</p>
+                    <div class="library-groups">
+                      <div class="library-group">
+                        <h4>Data handling</h4>
+                        <div class="library-tags"><span>pandas (pd)</span><span>NumPy (np)</span></div>
+                      </div>
+                      <div class="library-group">
+                        <h4>Charts and visualization</h4>
+                        <div class="library-tags"><span>matplotlib.pyplot (plt)</span><span>seaborn (sns)</span><span>plotly.express (px)</span><span>plotly.graph_objects (go)</span></div>
+                      </div>
+                      <div class="library-group">
+                        <h4>Machine learning and forecasting</h4>
+                        <div class="library-tags"><span>scikit-learn</span><span>StandardScaler</span><span>KMeans</span><span>LinearRegression</span><span>mean_absolute_error</span><span>mean_squared_error</span><span>r2_score</span><span>statsmodels</span><span>ExponentialSmoothing</span></div>
+                      </div>
+                      <div class="library-group">
+                        <h4>Notebook interactivity</h4>
+                        <div class="library-tags"><span>ipywidgets (widgets)</span><span>IPython.display</span><span>display</span><span>clear_output</span><span>HTML</span><span>os</span></div>
+                      </div>
+                    </div>
+                  </section>
+                </section>
+                <div class="project-actions">
+                  <a
+                    class="download-notebook"
+                    href="assets/Retail_Analytics_AI-Powered_Sales_forecasting_system.ipynb"
+                    download="Retail_Analytics_AI-Powered_Sales_forecasting_system.ipynb"
+                  >
+                    Download .ipynb
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-feature"
+              id="car-price-prediction-project"
+              data-project-category="data-analytics"
+            >
+              <header class="project-titlebar" data-project-number="02">
+                <span class="project-title-number">2)</span>
+                <div>
+                  <span class="project-title-kicker">Project 02 · Data analytics &amp; machine learning</span>
+                  <h2>Used Car Price Prediction</h2>
+                </div>
+              </header>
+              <div class="project-visual-column">
+                <section class="project-highlights" aria-labelledby="car-charts-heading">
+                  <div class="highlights-heading">
+                    <span class="highlights-icon" aria-hidden="true"></span>
+                    <div>
+                      <h3 id="car-charts-heading">Explore the analysis</h3>
+                      <p>Price comparisons calculated from the cleaned CarDekho dataset</p>
+                    </div>
+                  </div>
+
+                  <div class="notebook-chart-grid" style="--chart-count: 4" aria-label="Used-car price analysis charts">
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Average used-car price by fuel type"
+                      >
+                        <img src="assets/car-price-by-fuel.svg" alt="Average used-car selling price grouped by fuel type; sample counts are shown." loading="lazy" />
+                      </button>
+                      <figcaption>Average price by fuel type · sample counts shown</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Average used-car price by transmission"
+                      >
+                        <img src="assets/car-price-by-transmission.svg" alt="Average used-car selling price compared between manual and automatic transmissions." loading="lazy" />
+                      </button>
+                      <figcaption>Average price by transmission</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Average used-car price by vehicle age"
+                      >
+                        <img src="assets/car-price-by-age.svg" alt="Average used-car selling price grouped into four vehicle-age ranges." loading="lazy" />
+                      </button>
+                      <figcaption>Average price by vehicle age</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Average used-car price by kilometers driven"
+                      >
+                        <img src="assets/car-price-by-mileage.svg" alt="Average used-car selling price grouped by kilometers driven." loading="lazy" />
+                      </button>
+                      <figcaption>Average price by kilometers driven</figcaption>
+                    </figure>
+                  </div>
+
+                  <aside class="project-takeaways" aria-labelledby="car-takeaways-heading">
+                    <div class="takeaways-heading">
+                      <span class="takeaways-icon" aria-hidden="true">↗</span>
+                      <div>
+                        <h3 id="car-takeaways-heading">Model highlights</h3>
+                        <p>From the notebook's reported results</p>
+                      </div>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">95.10%</span>
+                      <p><strong>Reported R²</strong>Variance explained on the held-out test set.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">Random Forest</span>
+                      <p><strong>Prediction model</strong>Used inside a preprocessing-and-model pipeline.</p>
+                    </div>
+                    <div class="takeaway-item takeaway-caution">
+                      <span class="takeaway-value">Check pipeline</span>
+                      <p><strong>Validation note</strong>Fit imputation on training data only to avoid leakage.</p>
+                    </div>
+                  </aside>
+                </section>
+              </div>
+
+              <div class="project-feature-content">
+                <div class="project-meta">
+                  <span class="pill">Data Analytics · Machine Learning</span>
+                  <span class="year">Python · Jupyter</span>
+                </div>
+                <p>
+                  Built a scikit-learn machine-learning pipeline to estimate used-car selling prices from vehicle
+                  specifications and seller details. The notebook reports an R² score of 0.9510 on its test split.
+                </p>
+                <div class="project-metrics" aria-label="Project dataset and model">
+                  <span><strong>15,404</strong> cars</span>
+                  <span><strong>12</strong> input features</span>
+                  <span><strong>95.10%</strong> reported R²</span>
+                </div>
+                <div class="project-tech-list">
+                  Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Joblib
+                </div>
+
+                <section class="report-content" aria-label="Used car price prediction project report">
+                  <section class="report-card summary-card" aria-labelledby="car-summary-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon" aria-hidden="true">▤</span>
+                      <div>
+                        <span class="report-eyebrow">Project summary</span>
+                        <h3 id="car-summary-heading">Summary</h3>
+                      </div>
+                    </div>
+                    <p>
+                      This project prepares CarDekho listings and trains a Random Forest Regressor to predict a used
+                      car’s selling price. The workflow combines numeric imputation and scaling with categorical
+                      imputation and one-hot encoding in a single scikit-learn pipeline, evaluates predictions on a
+                      held-out split, inspects feature importance, and tests a sample Hyundai Creta.
+                    </p>
+                    <div class="summary-metrics" aria-label="Project overview">
+                      <span><strong>15,404</strong>car records</span>
+                      <span><strong>12</strong>predictor fields</span>
+                      <span><strong>0.9510</strong>reported R²</span>
+                    </div>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="car-steps-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon steps-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <span class="report-eyebrow">Project process</span>
+                        <h3 id="car-steps-heading">Next Steps — What I Did</h3>
+                      </div>
+                    </div>
+                    <ol class="report-steps">
+                      <li><span class="step-number">01</span><div><strong>Import data and ML libraries</strong><p>Set up pandas and NumPy, charting tools, scikit-learn preprocessing and model components, evaluation metrics, and Joblib.</p></div></li>
+                      <li><span class="step-number">02</span><div><strong>Load the CarDekho dataset</strong><p>Read <code>cardekho.csv</code> into a DataFrame; the notebook describes a dataset of 15,404 used-car records.</p></div></li>
+                      <li><span class="step-number">03</span><div><strong>Inspect fields and data quality</strong><p>Review the table shape, feature names, missing-value counts, and descriptive statistics.</p></div></li>
+                      <li><span class="step-number">04</span><div><strong>Clean duplicates and invalid values</strong><p>Drop the exported index column when present, remove duplicate rows, median-fill numeric missing values, and exclude non-positive age, distance, price, engine, or seat values.</p></div></li>
+                      <li><span class="step-number">05</span><div><strong>Save the cleaned dataset</strong><p>Export the prepared records as <code>cardekho_cleaned.csv</code>.</p></div></li>
+                      <li><span class="step-number">06</span><div><strong>Explore price patterns</strong><p>Check numeric correlations and compare average selling prices by transmission and fuel type.</p></div></li>
+                      <li><span class="step-number">07</span><div><strong>Separate predictors and target</strong><p>Use vehicle details and seller information as inputs; set <code>selling_price</code> as the value to predict.</p></div></li>
+                      <li><span class="step-number">08</span><div><strong>Create a reproducible train/test split</strong><p>Reserve 20% of the records for evaluation and use <code>random_state=42</code> for repeatability.</p></div></li>
+                      <li><span class="step-number">09</span><div><strong>Identify numeric and categorical columns</strong><p>Route numerical specifications separately from text categories so each type receives appropriate preparation.</p></div></li>
+                      <li><span class="step-number">10</span><div><strong>Build the numeric preprocessing pipeline</strong><p>Use median imputation followed by standard scaling for numeric inputs.</p></div></li>
+                      <li><span class="step-number">11</span><div><strong>Build the categorical preprocessing pipeline</strong><p>Fill missing categories with the most frequent value and one-hot encode categories, ignoring unseen values at prediction time.</p></div></li>
+                      <li><span class="step-number">12</span><div><strong>Combine preprocessing and Random Forest</strong><p>Join both transformers with a <code>ColumnTransformer</code>, then connect it to a 100-tree Random Forest Regressor.</p></div></li>
+                      <li><span class="step-number">13</span><div><strong>Train and predict</strong><p>Fit the complete pipeline using training data and generate selling-price predictions for the held-out records.</p></div></li>
+                      <li><span class="step-number">14</span><div><strong>Evaluate and inspect the model</strong><p>Calculate MAE, RMSE, and R², then rank transformed inputs by Random Forest feature importance.</p></div></li>
+                      <li><span class="step-number">15</span><div><strong>Test a sample and save the pipeline</strong><p>Predict a sample Hyundai Creta price and export the fitted pipeline as <code>cardekho_price_prediction_model.pkl</code>.</p></div></li>
+                    </ol>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="car-details-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon details-icon" aria-hidden="true">⌕</span>
+                      <div>
+                        <span class="report-eyebrow">DATA · MODEL · VALIDATION</span>
+                        <h3 id="car-details-heading">Project Details</h3>
+                      </div>
+                    </div>
+                    <h4>Dataset and input features</h4>
+                    <p>The notebook uses 15,404 CarDekho listings and 12 prediction inputs: car name, brand, model, vehicle age, kilometers driven, seller type, fuel type, transmission, mileage, engine size, maximum power, and seat count. The target is selling price.</p>
+
+                    <h4>Data preparation</h4>
+                    <ul>
+                      <li>Removes the optional <code>Unnamed: 0</code> index field and duplicate records.</li>
+                      <li>Fills numeric missing values with medians and filters out non-positive vehicle age, kilometers, selling price, engine size, and seat count.</li>
+                      <li>Exports the result to <code>cardekho_cleaned.csv</code>.</li>
+                    </ul>
+
+                    <h4>Preprocessing and model</h4>
+                    <ul>
+                      <li>Uses a reproducible 80/20 train/test split with <code>random_state=42</code>.</li>
+                      <li>Numeric inputs use median imputation and <code>StandardScaler</code>.</li>
+                      <li>Categorical inputs use most-frequent imputation and <code>OneHotEncoder(handle_unknown="ignore")</code>.</li>
+                      <li>A <code>ColumnTransformer</code> combines both branches with a 100-estimator Random Forest Regressor.</li>
+                    </ul>
+
+                    <h4>Evaluation and outputs</h4>
+                    <p>The notebook calculates MAE, RMSE, and R² on the test split and reports R² = 0.9510 (95.10% of test-set variance explained). It also ranks transformed feature importances, tries a Hyundai Creta example, and saves the fitted pipeline as <code>cardekho_price_prediction_model.pkl</code>.</p>
+
+                    <h4>Validation note and requirement</h4>
+                    <p>The notebook fills numeric missing values on the full dataset before splitting; for a leakage-safe evaluation, fit imputation only on the training split inside the pipeline. The original <code>cardekho.csv</code> dataset is needed to rerun the notebook and is not bundled with this portfolio.</p>
+                  </section>
+
+                  <section class="report-card libraries-card" aria-labelledby="car-libraries-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon libraries-icon" aria-hidden="true">&lt;/&gt;</span>
+                      <div>
+                        <span class="report-eyebrow">GOOGLE COLAB NOTEBOOK</span>
+                        <h3 id="car-libraries-heading">Libraries Imported in Colab</h3>
+                      </div>
+                    </div>
+                    <p>Libraries and scikit-learn components directly imported by this notebook.</p>
+                    <div class="library-groups">
+                      <div class="library-group"><h4>Data and charts</h4><div class="library-tags"><span>pandas (pd)</span><span>NumPy (np)</span><span>Matplotlib (plt)</span><span>Seaborn (sns)</span></div></div>
+                      <div class="library-group"><h4>Preprocessing and pipeline</h4><div class="library-tags"><span>train_test_split</span><span>ColumnTransformer</span><span>Pipeline</span><span>OneHotEncoder</span><span>StandardScaler</span><span>SimpleImputer</span></div></div>
+                      <div class="library-group"><h4>Model, metrics, and saving</h4><div class="library-tags"><span>RandomForestRegressor</span><span>mean_absolute_error</span><span>mean_squared_error</span><span>r2_score</span><span>joblib</span></div></div>
+                    </div>
+                  </section>
+                </section>
+
+                <div class="project-actions">
+                  <a
+                    class="download-notebook"
+                    href="assets/ML_Project_On_User_Car_Prediction.ipynb"
+                    download="ML_Project_On_User_Car_Prediction.ipynb"
+                  >
+                    Download .ipynb
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-feature"
+              id="redflag-fraud-detection-project"
+              data-project-category="data-analytics"
+            >
+              <header class="project-titlebar" data-project-number="03">
+                <span class="project-title-number">3)</span>
+                <div>
+                  <span class="project-title-kicker">Project 03 · Financial forensics &amp; risk analytics</span>
+                  <h2>RedFlag — Financial Fraud Detection &amp; Transaction Risk Analytics</h2>
+                </div>
+              </header>
+
+              <div class="project-visual-column">
+                <section class="project-highlights" aria-labelledby="redflag-charts-heading">
+                  <div class="highlights-heading">
+                    <span class="highlights-icon" aria-hidden="true"></span>
+                    <div>
+                      <h3 id="redflag-charts-heading">Explore the analysis</h3>
+                      <p>Counts transcribed from the notebook's final fraud-summary table</p>
+                    </div>
+                  </div>
+
+                  <div class="notebook-chart-grid" style="--chart-count: 2" aria-label="Fraud pattern summary charts">
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Reported RedFlag counts for all 12 patterns"
+                      >
+                        <img
+                          src="assets/redflag-pattern-counts.svg"
+                          alt="Bar chart of the notebook's reported counts for 12 fraud patterns. Geographic impossibility is highest at 80; these are reported flags, not confirmed fraud."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>Reported counts by pattern · flags are not confirmed fraud</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Five patterns with the highest reported counts"
+                      >
+                        <img
+                          src="assets/redflag-top-patterns.svg"
+                          alt="The five highest counts in the notebook's static summary: geographic impossibility 80, mule accounts 30, dormant-then-active 26, failed-then-succeeded 25, refund abuse 24."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>Highest reported pattern counts</figcaption>
+                    </figure>
+                  </div>
+
+                  <aside class="project-takeaways" aria-labelledby="redflag-takeaways-heading">
+                    <div class="takeaways-heading">
+                      <span class="takeaways-icon" aria-hidden="true">↗</span>
+                      <div>
+                        <h3 id="redflag-takeaways-heading">Risk-analysis highlights</h3>
+                        <p>Dataset overview and notebook caveat</p>
+                      </div>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">200,594</span>
+                      <p><strong>Transactions</strong>Across the notebook's January–June 2024 dataset.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">14,755</span>
+                      <p><strong>Distinct users</strong>And 800 merchants noted by the notebook.</p>
+                    </div>
+                    <div class="takeaway-item takeaway-caution">
+                      <span class="takeaway-value">Review required</span>
+                      <p><strong>Alert interpretation</strong>A flagged pattern is a lead for investigation, not proof of fraud.</p>
+                    </div>
+                  </aside>
+                </section>
+              </div>
+
+              <div class="project-feature-content">
+                <div class="project-meta">
+                  <span class="pill">Data Analytics · Fraud-Risk Detection</span>
+                  <span class="year">MySQL · Python · Colab</span>
+                </div>
+                <p>
+                  Explored transaction-risk patterns using SQL queries against a MySQL transaction database, then
+                  summarized and visualized the reported fraud-pattern counts in Python. The notebook describes
+                  200,594 transactions, 14,755 users, and 800 merchants across January–June 2024.
+                </p>
+                <div class="project-metrics" aria-label="Fraud analytics dataset">
+                  <span><strong>200,594</strong> transactions</span>
+                  <span><strong>14,755</strong> users</span>
+                  <span><strong>800</strong> merchants</span>
+                </div>
+                <div class="project-tech-list">
+                  MySQL 8 · SQL · Python · Pandas · Matplotlib · mysql-connector-python · Google Colab
+                </div>
+
+                <section class="report-content" aria-label="RedFlag fraud detection project report">
+                  <section class="report-card summary-card" aria-labelledby="redflag-summary-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon" aria-hidden="true">▤</span>
+                      <div>
+                        <span class="report-eyebrow">Project summary</span>
+                        <h3 id="redflag-summary-heading">Summary</h3>
+                      </div>
+                    </div>
+                    <p>
+                      RedFlag is a financial-risk analytics project that connects a Google Colab notebook to a MySQL
+                      transaction database. It inspects dataset coverage, runs a SQL daily-transaction velocity check,
+                      and presents a summary table of 12 named suspicious-activity patterns with a chart and CSV export.
+                      These flags are screening signals for human review, not confirmed fraud labels.
+                    </p>
+                    <div class="summary-metrics" aria-label="Project overview">
+                      <span><strong>200,594</strong>transactions</span>
+                      <span><strong>12</strong>reported patterns</span>
+                      <span><strong>Jan–Jun 2024</strong>coverage</span>
+                    </div>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="redflag-steps-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon steps-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <span class="report-eyebrow">Project process</span>
+                        <h3 id="redflag-steps-heading">Next Steps — What I Did</h3>
+                      </div>
+                    </div>
+                    <ol class="report-steps">
+                      <li><span class="step-number">01</span><div><strong>Prepare the Colab environment</strong><p>Install and start MySQL Server, and install the notebook dependencies, including mysql-connector-python, pandas, and Matplotlib.</p></div></li>
+                      <li><span class="step-number">02</span><div><strong>Import Python and database libraries</strong><p>Import os, subprocess, time, re, pandas, mysql.connector, and Matplotlib for environment setup, database access, tabular analysis, and plotting.</p></div></li>
+                      <li><span class="step-number">03</span><div><strong>Connect to the RedFlag MySQL database</strong><p>Open a local connection to the <code>redflag</code> database prepared in MySQL.</p></div></li>
+                      <li><span class="step-number">04</span><div><strong>Inspect transaction coverage</strong><p>Query the transaction table for total records, distinct users, and the earliest and latest transaction timestamps.</p></div></li>
+                      <li><span class="step-number">05</span><div><strong>Run the velocity-risk SQL query</strong><p>Group transactions by user and calendar date, then flag user-days with at least 30 transactions for review.</p></div></li>
+                      <li><span class="step-number">06</span><div><strong>Build the 12-pattern summary table</strong><p>Assemble the notebook's reported counts for velocity, round amounts, card testing, failed-then-succeeded activity, odd hours, mule accounts, refunds, collusion, threshold behavior, dormant accounts, velocity spikes, and geographic impossibility.</p></div></li>
+                      <li><span class="step-number">07</span><div><strong>Visualize pattern counts</strong><p>Create a Matplotlib bar chart from the summary table to compare the notebook's reported flag counts.</p></div></li>
+                      <li><span class="step-number">08</span><div><strong>Export the summary for review</strong><p>Save the pattern/count table as <code>RedFlag_Fraud_Summary.csv</code>.</p></div></li>
+                      <li><span class="step-number">09</span><div><strong>Review alerts as investigation leads</strong><p>Use thresholds and pattern summaries to prioritize analyst review; validate each alert against transaction context before drawing conclusions.</p></div></li>
+                    </ol>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="redflag-details-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon details-icon" aria-hidden="true">⌕</span>
+                      <div>
+                        <span class="report-eyebrow">DATA · SQL · RESULTS</span>
+                        <h3 id="redflag-details-heading">Project Details</h3>
+                      </div>
+                    </div>
+                    <h4>Dataset and database</h4>
+                    <ul>
+                      <li>The notebook describes 200,594 transactions, 14,755 distinct users, and 800 merchants.</li>
+                      <li>Reported transaction coverage is January 1 to June 28, 2024.</li>
+                      <li>The notebook expects a MySQL database named <code>redflag</code> with a <code>transactions</code> table.</li>
+                    </ul>
+
+                    <h4>Patterns listed in the notebook summary</h4>
+                    <p>Velocity fraud (2), round-amount clustering (0), card testing (1), failed-then-succeeded (25), odd-hour concentration (20), mule accounts (30), refund abuse (24), merchant collusion (15), just-under-threshold (20), dormant-then-active (26), velocity spike (3), and geographic impossibility (80). These values are reported summary counts; overlapping patterns may refer to the same underlying activity.</p>
+
+                    <h4>Important implementation note</h4>
+                    <p>The notebook executes a SQL query for the daily velocity threshold, but the P1–P12 counts in the final summary are entered directly into a Python DataFrame. It does not run twelve rule queries to derive those counts. Therefore, the chart reflects the notebook's stated values and should not be read as independently validated detection results.</p>
+
+                    <h4>Interpretation and rerun requirements</h4>
+                    <p>Alerts are rule-based leads and require investigation; a high count is not proof of fraud. To rerun the notebook, load the supplied RedFlag transaction SQL into MySQL, prepare the <code>redflag</code> database, and then run the notebook in Colab. The SQL dataset is not bundled with this portfolio download.</p>
+                  </section>
+
+                  <section class="report-card libraries-card" aria-labelledby="redflag-libraries-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon libraries-icon" aria-hidden="true">&lt;/&gt;</span>
+                      <div>
+                        <span class="report-eyebrow">GOOGLE COLAB NOTEBOOK</span>
+                        <h3 id="redflag-libraries-heading">Libraries Imported in Colab</h3>
+                      </div>
+                    </div>
+                    <p>Python modules directly imported or installed by the notebook.</p>
+                    <div class="library-groups">
+                      <div class="library-group"><h4>Data and charts</h4><div class="library-tags"><span>pandas (pd)</span><span>Matplotlib (plt)</span></div></div>
+                      <div class="library-group"><h4>Database access</h4><div class="library-tags"><span>mysql-connector-python</span><span>mysql.connector</span></div></div>
+                      <div class="library-group"><h4>Environment and utilities</h4><div class="library-tags"><span>os</span><span>subprocess</span><span>time</span><span>re</span></div></div>
+                    </div>
+                  </section>
+                </section>
+
+                <div class="project-actions">
+                  <a
+                    class="download-notebook"
+                    href="assets/RedFlag_Fraud_Detection_Analytics.ipynb"
+                    download="RedFlag_Fraud_Detection_Analytics.ipynb"
+                  >
+                    Download .ipynb
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-feature"
+              id="bangalore-tech-salary-decoder-project"
+              data-project-category="data-analytics"
+            >
+              <header class="project-titlebar" data-project-number="04">
+                <span class="project-title-number">4)</span>
+                <div>
+                  <span class="project-title-kicker">Project 04 · Compensation intelligence &amp; career EDA</span>
+                  <h2>Bangalore Tech Salary Decoder</h2>
+                </div>
+              </header>
+
+              <div class="project-visual-column">
+                <section class="project-highlights" aria-labelledby="salary-charts-heading">
+                  <div class="highlights-heading">
+                    <span class="highlights-icon" aria-hidden="true"></span>
+                    <div>
+                      <h3 id="salary-charts-heading">Explore the analysis</h3>
+                      <p>Notebook-reported salary benchmarks and dataset scope</p>
+                    </div>
+                  </div>
+
+                  <div class="notebook-chart-grid salary-chart-grid" style="--chart-count: 2" aria-label="Bangalore technology salary analysis visuals">
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge chart: Notebook-reported salary benchmarks"
+                      >
+                        <img
+                          src="assets/bangalore-salary-benchmarks.svg?v=2"
+                          alt="Two notebook-reported salary averages: Product Manager role at 36.41 lakh rupees per annum and Unicorn company type at 29.86 lakh rupees per annum. These are separate groupings, not a head-to-head comparison."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>Reported benchmark averages · separate role and company groupings</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge infographic: Dataset scope reported by the notebook"
+                      >
+                        <img
+                          src="assets/bangalore-salary-dataset-scope.svg?v=2"
+                          alt="Notebook dataset description: 1,000 technology professionals across 36 companies."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>Dataset scope stated in the notebook</figcaption>
+                    </figure>
+                  </div>
+
+                  <aside class="project-takeaways" aria-labelledby="salary-takeaways-heading">
+                    <div class="takeaways-heading">
+                      <span class="takeaways-icon" aria-hidden="true">↗</span>
+                      <div>
+                        <h3 id="salary-takeaways-heading">Compensation highlights</h3>
+                        <p>As stated in the notebook's printed report</p>
+                      </div>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">₹36.41 LPA</span>
+                      <p><strong>Product Manager</strong>Notebook-reported highest-paying role average.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">₹29.86 LPA</span>
+                      <p><strong>Unicorn companies</strong>Notebook-reported highest company-type average.</p>
+                    </div>
+                    <div class="takeaway-item takeaway-caution">
+                      <span class="takeaway-value">CSV needed</span>
+                      <p><strong>Reproducibility note</strong>The source dataset is not included with the notebook.</p>
+                    </div>
+                  </aside>
+                </section>
+              </div>
+
+              <div class="project-feature-content">
+                <div class="project-meta">
+                  <span class="pill">Data Analytics · Salary Benchmarking</span>
+                  <span class="year">Python · Pandas · Colab</span>
+                </div>
+                <p>
+                  Cleaned and explored Bangalore technology compensation data to summarize salary patterns across job
+                  roles, experience levels, and company types. The notebook describes 1,000 professionals across 36
+                  companies and reports Product Manager and Unicorn-company salary benchmarks.
+                </p>
+                <div class="project-metrics" aria-label="Salary analytics dataset and reported insight">
+                  <span><strong>1,000</strong> professionals stated</span>
+                  <span><strong>36</strong> companies stated</span>
+                  <span><strong>₹36.41 LPA</strong> reported PM average</span>
+                </div>
+                <div class="project-tech-list">
+                  Python · Pandas · NumPy · Matplotlib · Google Colab
+                </div>
+
+                <section class="report-content" aria-label="Bangalore Tech Salary Decoder project report">
+                  <section class="report-card summary-card" aria-labelledby="salary-summary-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon" aria-hidden="true">▤</span>
+                      <div>
+                        <span class="report-eyebrow">Project summary</span>
+                        <h3 id="salary-summary-heading">Summary</h3>
+                      </div>
+                    </div>
+                    <p>
+                      This project cleans and analyzes a Bangalore technology salary dataset in Google Colab. It
+                      standardizes company and education categories, converts CTC values into numeric LPA, and
+                      summarizes compensation by role, backend experience, and company type. The notebook reports
+                      PM at ₹36.41 LPA and Unicorn companies at ₹29.86 LPA as the highest averages in their respective
+                      groupings. These are the notebook's stated results; the source CSV is not bundled here for
+                      independent reproduction.
+                    </p>
+                    <div class="summary-metrics" aria-label="Project overview">
+                      <span><strong>1,000</strong>professionals stated</span>
+                      <span><strong>36</strong>companies stated</span>
+                      <span><strong>3</strong>compensation cuts explored</span>
+                    </div>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="salary-steps-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon steps-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <span class="report-eyebrow">Project process</span>
+                        <h3 id="salary-steps-heading">Next Steps — What I Did</h3>
+                      </div>
+                    </div>
+                    <ol class="report-steps">
+                      <li><span class="step-number">01</span><div><strong>Load the salary dataset</strong><p>Read <code>bangalore_tech_salaries.csv</code> into a Pandas DataFrame and inspect its dimensions, missing values, and duplicate rows.</p></div></li>
+                      <li><span class="step-number">02</span><div><strong>Standardize column names</strong><p>Trim whitespace, convert labels to lowercase, and replace spaces with underscores for consistent column access.</p></div></li>
+                      <li><span class="step-number">03</span><div><strong>Remove duplicate records</strong><p>Drop duplicate rows before continuing the salary analysis.</p></div></li>
+                      <li><span class="step-number">04</span><div><strong>Normalize company and education categories</strong><p>Standardize company-type labels and map education abbreviations and numeric codes to Tier 1, Tier 2, and Tier 3.</p></div></li>
+                      <li><span class="step-number">05</span><div><strong>Clean current and previous CTC</strong><p>Remove currency symbols, LPA text, and commas; convert values to numbers and scale large rupee amounts into LPA.</p></div></li>
+                      <li><span class="step-number">06</span><div><strong>Prepare valid current-salary records</strong><p>Remove rows without a usable current CTC and report the remaining row count.</p></div></li>
+                      <li><span class="step-number">07</span><div><strong>Summarize salaries by role</strong><p>Calculate count, mean, median, minimum, and maximum current CTC for each role.</p></div></li>
+                      <li><span class="step-number">08</span><div><strong>Explore experience and company type</strong><p>Calculate average SDE Backend salary by years of experience and average salary by company type.</p></div></li>
+                      <li><span class="step-number">09</span><div><strong>Review the printed salary report</strong><p>Present the notebook's stated highest-average role and company type; verify these hard-coded headline values against the source CSV before reuse.</p></div></li>
+                    </ol>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="salary-details-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon details-icon" aria-hidden="true">⌕</span>
+                      <div>
+                        <span class="report-eyebrow">DATA · CLEANING · RESULTS</span>
+                        <h3 id="salary-details-heading">Project Details</h3>
+                      </div>
+                    </div>
+                    <h4>Dataset and analysis</h4>
+                    <ul>
+                      <li>The notebook describes 1,000 verified technology professionals across 36 companies.</li>
+                      <li>Compensation is analyzed in LPA using current and previous CTC fields.</li>
+                      <li>Salary views include role-level descriptive statistics, SDE Backend salary by years of experience, and average salary by company type.</li>
+                    </ul>
+
+                    <h4>Data-cleaning approach</h4>
+                    <p>Column labels are normalized; duplicate records are removed; company types and education tiers are standardized; CTC text is converted to numeric values; and records missing current CTC are excluded. Values above 1,000 are divided by 100,000 to convert rupees into LPA.</p>
+
+                    <h4>Notebook-reported results</h4>
+                    <p>The final printed report states Product Manager as the highest-paying role at ₹36.41 LPA and Unicorn as the highest-paying company type at ₹29.86 LPA. It also prints zero professionals whose current CTC is below their previous CTC. These headline values are literal report text in the notebook, not calculated assertions in that final cell; verify them against the CSV before treating them as validated findings.</p>
+
+                    <h4>Reproduction note</h4>
+                    <p>The notebook expects <code>bangalore_tech_salaries.csv</code> in the Colab working directory, but the dataset was not supplied with this project. The notebook computes grouped salary tables but does not save chart outputs, so the visuals here present only its stated dataset scope and headline averages.</p>
+                  </section>
+
+                  <section class="report-card libraries-card" aria-labelledby="salary-libraries-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon libraries-icon" aria-hidden="true">&lt;/&gt;</span>
+                      <div>
+                        <span class="report-eyebrow">GOOGLE COLAB NOTEBOOK</span>
+                        <h3 id="salary-libraries-heading">Libraries Imported in Colab</h3>
+                      </div>
+                    </div>
+                    <p>Python libraries directly imported by this notebook.</p>
+                    <div class="library-groups">
+                      <div class="library-group"><h4>Data analysis</h4><div class="library-tags"><span>pandas (pd)</span><span>NumPy (np)</span></div></div>
+                      <div class="library-group"><h4>Visualization</h4><div class="library-tags"><span>Matplotlib.pyplot (plt)</span></div></div>
+                    </div>
+                  </section>
+                </section>
+
+                <div class="project-actions">
+                  <a
+                    class="download-notebook"
+                    href="assets/Bangalore_Tech_Salary_Decoder.ipynb"
+                    download="Bangalore_Tech_Salary_Decoder.ipynb"
+                  >
+                    Download .ipynb
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-feature whatsapp-project"
+              id="whatsapp-chat-intelligence-project"
+              data-project-category="data-analytics"
+              data-sync-visual-height="false"
+            >
+              <header class="project-titlebar" data-project-number="05">
+                <span class="project-title-number">5)</span>
+                <div>
+                  <span class="project-title-kicker">Project 05 · Conversational analytics &amp; text EDA</span>
+                  <h2>WhatsApp Chat Intelligence &amp; Conversational Text EDA</h2>
+                </div>
+              </header>
+
+              <div class="project-visual-column">
+                <section class="project-highlights" aria-labelledby="whatsapp-charts-heading">
+                  <div class="highlights-heading">
+                    <span class="highlights-icon" aria-hidden="true"></span>
+                    <div>
+                      <h3 id="whatsapp-charts-heading">Explore the analysis</h3>
+                      <p>Notebook workflow and metrics calculated from a supplied chat export</p>
+                    </div>
+                  </div>
+
+                  <div class="notebook-chart-grid whatsapp-chart-grid" style="--chart-count: 2" aria-label="WhatsApp chat analysis workflow and metrics">
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge diagram: Chat export parsing workflow"
+                      >
+                        <img
+                          src="assets/whatsapp-chat-parsing-workflow.svg?v=2"
+                          alt="Workflow diagram: read a local WhatsApp export with encoding fallbacks, parse timestamp, sender and message text, then build structured records."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>From local export to structured messages</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button
+                        class="chart-open-button"
+                        type="button"
+                        data-chart-open
+                        aria-label="Enlarge diagram: Conversational metrics calculated"
+                      >
+                        <img
+                          src="assets/whatsapp-chat-metrics.svg?v=2"
+                          alt="Metrics computed by the notebook: total parsed messages, participant message counts and shares, and average, median and maximum words per message. No fixed results are shown because no chat export was included."
+                          loading="lazy"
+                        />
+                      </button>
+                      <figcaption>Metrics computed from the user's input file · no sample results shown</figcaption>
+                    </figure>
+                  </div>
+
+                  <aside class="project-takeaways" aria-labelledby="whatsapp-takeaways-heading">
+                    <div class="takeaways-heading">
+                      <span class="takeaways-icon" aria-hidden="true">↗</span>
+                      <div>
+                        <h3 id="whatsapp-takeaways-heading">Conversation insights</h3>
+                        <p>Computed when a chat export is provided</p>
+                      </div>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">Per sender</span>
+                      <p><strong>Participation</strong>Message counts and percentage share for each participant.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">Words</span>
+                      <p><strong>Message length</strong>Average, median, and maximum word counts.</p>
+                    </div>
+                    <div class="takeaway-item takeaway-caution">
+                      <span class="takeaway-value">Private data</span>
+                      <p><strong>Use care</strong>The notebook previews the first five parsed messages in its output.</p>
+                    </div>
+                  </aside>
+                </section>
+              </div>
+
+              <div class="project-feature-content">
+                <div class="project-meta">
+                  <span class="pill">Data Analytics · Conversational EDA</span>
+                  <span class="year">Python · NumPy · Colab</span>
+                </div>
+                <p>
+                  Built a lightweight WhatsApp export parser that converts unstructured chat lines into structured
+                  message records, then summarizes participant activity and message length. The notebook uses Python
+                  core data structures and NumPy rather than a heavy text-processing framework.
+                </p>
+                <div class="project-metrics" aria-label="WhatsApp chat analytics workflow">
+                  <span><strong>3</strong> parsed message fields</span>
+                  <span><strong>2</strong> analysis dimensions</span>
+                  <span><strong>0</strong> chat messages included</span>
+                </div>
+                <div class="project-tech-list">
+                  Python · Core Strings · Lists · Dictionaries · NumPy · File I/O · Google Colab
+                </div>
+
+                <section class="report-content" aria-label="WhatsApp Chat Intelligence project report">
+                  <section class="report-card summary-card" aria-labelledby="whatsapp-summary-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon" aria-hidden="true">▤</span>
+                      <div>
+                        <span class="report-eyebrow">Project summary</span>
+                        <h3 id="whatsapp-summary-heading">Summary</h3>
+                      </div>
+                    </div>
+                    <p>
+                      This notebook parses a user-supplied WhatsApp text export into timestamp, sender, and message
+                      fields. It supports multiple text encodings, counts messages per participant, calculates each
+                      participant's share, and summarizes message word lengths. No actual chat export or computed
+                      conversation results were included, so this portfolio page shows the analysis workflow rather
+                      than invented participant statistics.
+                    </p>
+                    <div class="summary-metrics" aria-label="Project overview">
+                      <span><strong>3</strong>structured fields</span>
+                      <span><strong>2</strong>EDA dimensions</span>
+                      <span><strong>1</strong>local chat export required</span>
+                    </div>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="whatsapp-steps-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon steps-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <span class="report-eyebrow">Project process</span>
+                        <h3 id="whatsapp-steps-heading">Next Steps — What I Did</h3>
+                      </div>
+                    </div>
+                    <ol class="report-steps">
+                      <li><span class="step-number">01</span><div><strong>Prepare a WhatsApp text export</strong><p>Provide the exported chat as <code>chaapa.txt</code> in the notebook's working directory; no export file is bundled with this portfolio.</p></div></li>
+                      <li><span class="step-number">02</span><div><strong>Read the file with encoding fallbacks</strong><p>Try UTF-8, UTF-16, and Latin-1; if text decoding fails, read bytes and decode with Latin-1 as a final fallback.</p></div></li>
+                      <li><span class="step-number">03</span><div><strong>Filter candidate message lines</strong><p>Skip blank lines and lines that do not contain the expected WhatsApp-style date/time separator and sender separator.</p></div></li>
+                      <li><span class="step-number">04</span><div><strong>Split each message into fields</strong><p>Separate the timestamp from the remaining line, then split the sender from the message text.</p></div></li>
+                      <li><span class="step-number">05</span><div><strong>Store messages as structured records</strong><p>Append each parsed message as a dictionary containing timestamp, sender, and text fields.</p></div></li>
+                      <li><span class="step-number">06</span><div><strong>Review parsing volume and a small preview</strong><p>Print the total parsed-message count and the first five parsed messages to inspect the parser output.</p></div></li>
+                      <li><span class="step-number">07</span><div><strong>Measure participant activity</strong><p>Use NumPy unique-value counts to calculate each sender's message count and percentage of parsed messages.</p></div></li>
+                      <li><span class="step-number">08</span><div><strong>Analyze message word counts</strong><p>Calculate the average, median, and maximum number of words in the parsed message text.</p></div></li>
+                      <li><span class="step-number">09</span><div><strong>Interpret results with privacy and parser limits in mind</strong><p>Review the export locally, anonymize names before sharing, and account for multiline messages or system events that may not match the parser's expected line format.</p></div></li>
+                    </ol>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="whatsapp-details-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon details-icon" aria-hidden="true">⌕</span>
+                      <div>
+                        <span class="report-eyebrow">PARSING · METRICS · LIMITS</span>
+                        <h3 id="whatsapp-details-heading">Project Details</h3>
+                      </div>
+                    </div>
+                    <h4>Input and structured output</h4>
+                    <ul>
+                      <li>Input filename expected by the notebook: <code>chaapa.txt</code>.</li>
+                      <li>Parsed records contain <code>timestamp</code>, <code>sender</code>, and <code>text</code> fields.</li>
+                      <li>No source chat export or execution output is included in the project download.</li>
+                    </ul>
+
+                    <h4>EDA performed</h4>
+                    <p>The notebook reports total parsed messages, per-sender message counts and percentage shares, and average, median, and maximum message word counts. These results depend on the chat file supplied at runtime; no participant names or numerical chat metrics are claimed here.</p>
+
+                    <h4>Parsing assumptions and limitations</h4>
+                    <p>The parser expects a line containing <code> - </code> followed by a sender/message separator <code>: </code>. Blank lines and non-matching lines are skipped. Multiline message continuations and some system/event lines may not be represented correctly, and the encoding fallback cannot guarantee every export is interpreted perfectly.</p>
+
+                    <h4>Privacy note</h4>
+                    <p>The notebook prints a preview of the first five parsed messages. Chat exports can contain sensitive personal information: run the notebook only on files you are authorized to analyze, avoid sharing raw outputs, and anonymize names or message text before publishing results.</p>
+                  </section>
+
+                  <section class="report-card libraries-card" aria-labelledby="whatsapp-libraries-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon libraries-icon" aria-hidden="true">&lt;/&gt;</span>
+                      <div>
+                        <span class="report-eyebrow">GOOGLE COLAB NOTEBOOK</span>
+                        <h3 id="whatsapp-libraries-heading">Libraries Imported in Colab</h3>
+                      </div>
+                    </div>
+                    <p>External and standard-library imports used by the notebook.</p>
+                    <div class="library-groups">
+                      <div class="library-group"><h4>Numerical analysis</h4><div class="library-tags"><span>NumPy (np)</span></div></div>
+                      <div class="library-group"><h4>Python built-ins</h4><div class="library-tags"><span>open / file I/O</span><span>strings</span><span>lists</span><span>dictionaries</span><span>sets / tuples</span></div></div>
+                    </div>
+                  </section>
+                </section>
+
+                <div class="project-actions">
+                  <a
+                    class="download-notebook"
+                    href="assets/WhatsApp_Chat_Intelligence_EDA.ipynb"
+                    download="WhatsApp_Chat_Intelligence_EDA.ipynb"
+                  >
+                    Download .ipynb
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-feature"
+              id="bingeplay-streaming-analytics-project"
+              data-project-category="data-analytics"
+            >
+              <header class="project-titlebar" data-project-number="06">
+                <span class="project-title-number">6)</span>
+                <div>
+                  <span class="project-title-kicker">Project 06 · Subscription streaming &amp; customer analytics</span>
+                  <h2>BingePlay Streaming Platform Analytics &amp; EDA</h2>
+                </div>
+              </header>
+
+              <div class="project-visual-column">
+                <section class="project-highlights" aria-labelledby="bingeplay-charts-heading">
+                  <div class="highlights-heading">
+                    <span class="highlights-icon" aria-hidden="true"></span>
+                    <div>
+                      <h3 id="bingeplay-charts-heading">Explore the analysis</h3>
+                      <p>CSV-derived outputs saved in the notebook</p>
+                    </div>
+                  </div>
+
+                  <div class="notebook-chart-grid" style="--chart-count: 5" aria-label="BingePlay user, subscription, content and data-quality charts">
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: BingePlay users by city">
+                        <img src="assets/bingeplay-users-by-city.svg" alt="Users by city from the notebook output: Mumbai 197, Bengaluru 180, Delhi 160, Hyderabad 123, Chennai 102, Pune 85, Kolkata 66, Ahmedabad 45, Jaipur 22, Kochi 20." loading="lazy" />
+                      </button>
+                      <figcaption>User distribution across 10 cities</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: BingePlay users by age group">
+                        <img src="assets/bingeplay-users-by-age.svg" alt="Users by age group from saved notebook output: 25 to 34 is 335, 18 to 24 is 307, 35 to 44 is 221, 45 to 54 is 89, and 55 plus is 48." loading="lazy" />
+                      </button>
+                      <figcaption>Age-group counts from the 1,000-row Users dataset</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: BingePlay subscriptions by plan">
+                        <img src="assets/bingeplay-subscriptions-by-plan.svg" alt="Subscription plan rows in the notebook output: Basic 611, Premium 258, and Family 131, totaling 1,000." loading="lazy" />
+                      </button>
+                      <figcaption>Plan distribution from the 1,000-row Subscriptions dataset</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: BingePlay titles by genre">
+                        <img src="assets/bingeplay-shows-by-genre.svg" alt="Titles by category from the notebook output: Drama 25, Thriller 21, Romance 14, Comedy 11, Kids 9, Reality 8, Action 6, Documentary 6." loading="lazy" />
+                      </button>
+                      <figcaption>Content-category counts across 100 shows</figcaption>
+                    </figure>
+                    <figure class="notebook-chart">
+                      <button class="chart-open-button" type="button" data-chart-open aria-label="Enlarge chart: BingePlay data quality and watch duration">
+                        <img src="assets/bingeplay-data-quality-watch-time.svg" alt="Notebook outputs report 516 missing end_date values in Subscriptions, zero duplicate rows in each of five datasets, and watch duration from 1 to 155 minutes with a 30.56-minute average." loading="lazy" />
+                      </button>
+                      <figcaption>Data-quality checks and watch-duration summary</figcaption>
+                    </figure>
+                  </div>
+
+                  <aside class="project-takeaways" aria-labelledby="bingeplay-takeaways-heading">
+                    <div class="takeaways-heading">
+                      <span class="takeaways-icon" aria-hidden="true">↗</span>
+                      <div>
+                        <h3 id="bingeplay-takeaways-heading">EDA highlights</h3>
+                        <p>Calculated outputs from the notebook's CSV cells</p>
+                      </div>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">30.56 min</span>
+                      <p><strong>Average watch duration</strong>Across the watch-session rows.</p>
+                    </div>
+                    <div class="takeaway-item">
+                      <span class="takeaway-value">25 titles</span>
+                      <p><strong>Largest content category</strong>Drama, in the 100-row Shows dataset.</p>
+                    </div>
+                    <div class="takeaway-item takeaway-caution">
+                      <span class="takeaway-value">Validate notes</span>
+                      <p><strong>Data consistency</strong>Some static markdown claims conflict with the CSV-derived counts.</p>
+                    </div>
+                  </aside>
+                </section>
+              </div>
+
+              <div class="project-feature-content">
+                <div class="project-meta">
+                  <span class="pill">Data Analytics · Streaming &amp; Subscription EDA</span>
+                  <span class="year">Python · Pandas · NumPy · Matplotlib</span>
+                </div>
+                <p>
+                  Explored a streaming-platform dataset spanning users, subscriptions, shows, watch sessions, and
+                  ratings. The notebook audits data quality, removes duplicate rows, and examines city, age-group,
+                  subscription-plan, content-category, and watch-duration patterns.
+                </p>
+                <div class="project-metrics" aria-label="BingePlay dataset scope">
+                  <span><strong>5</strong> related datasets</span>
+                  <span><strong>4,100</strong> CSV rows before cleaning</span>
+                  <span><strong>30.56 min</strong> average watch duration</span>
+                </div>
+                <div class="project-tech-list">
+                  Python · Pandas · NumPy · Matplotlib · CSV Data Cleaning · Exploratory Data Analysis
+                </div>
+
+                <section class="report-content" aria-label="BingePlay streaming platform project report">
+                  <section class="report-card summary-card" aria-labelledby="bingeplay-summary-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon" aria-hidden="true">▤</span>
+                      <div>
+                        <span class="report-eyebrow">Project summary</span>
+                        <h3 id="bingeplay-summary-heading">Summary</h3>
+                      </div>
+                    </div>
+                    <p>
+                      This project performs exploratory analysis on five BingePlay CSV datasets: 1,000 users,
+                      1,000 subscriptions, 100 shows, 1,000 watch sessions, and 1,000 ratings. The notebook checks
+                      missing values and duplicates, removes duplicate rows, and explores user demographics,
+                      subscription plans, content categories, and watch duration. The saved outputs show an average
+                      watch session of 30.56 minutes and Drama as the largest content category with 25 of 100 shows.
+                      Conflicting narrative-only summary figures are called out rather than repeated as verified results.
+                    </p>
+                    <div class="summary-metrics" aria-label="Project overview">
+                      <span><strong>5</strong>input datasets</span>
+                      <span><strong>4,100</strong>rows loaded</span>
+                      <span><strong>516</strong>missing subscription end dates</span>
+                    </div>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="bingeplay-steps-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon steps-icon" aria-hidden="true">✓</span>
+                      <div>
+                        <span class="report-eyebrow">Project process</span>
+                        <h3 id="bingeplay-steps-heading">Next Steps — What I Did</h3>
+                      </div>
+                    </div>
+                    <ol class="report-steps">
+                      <li><span class="step-number">01</span><div><strong>Import the notebook libraries</strong><p>Load Pandas, NumPy, and Matplotlib for tabular analysis, numerical summaries, and plots.</p></div></li>
+                      <li><span class="step-number">02</span><div><strong>Load five related CSV datasets</strong><p>Read users, subscriptions, shows, watch sessions, and ratings into separate DataFrames from the Colab <code>/content</code> directory.</p></div></li>
+                      <li><span class="step-number">03</span><div><strong>Inspect dataset size and schema</strong><p>Review row/column counts, column names, data types, descriptive summaries, and sample records for each table.</p></div></li>
+                      <li><span class="step-number">04</span><div><strong>Audit missing values and duplicates</strong><p>Count missing cells and duplicate rows in each source dataset; the saved output shows 516 missing values in Subscriptions.end_date and zero duplicate rows.</p></div></li>
+                      <li><span class="step-number">05</span><div><strong>Create duplicate-cleaned copies</strong><p>Apply <code>drop_duplicates()</code> to each dataset and retain the resulting tables in a cleaned-dataset dictionary.</p></div></li>
+                      <li><span class="step-number">06</span><div><strong>Validate cleaned tables</strong><p>Recheck each dataset's size, missing-cell count, duplicate count, and data types after duplicate removal.</p></div></li>
+                      <li><span class="step-number">07</span><div><strong>Explore user demographics</strong><p>Count users by city and age group, then plot the distributions using the notebook's saved Pandas/Matplotlib outputs.</p></div></li>
+                      <li><span class="step-number">08</span><div><strong>Review subscription and content mix</strong><p>Count subscriptions by plan and titles by category; Basic leads the saved plan counts and Drama leads the category counts.</p></div></li>
+                      <li><span class="step-number">09</span><div><strong>Summarize watch duration</strong><p>Calculate the mean, maximum, and minimum values from the watch-session <code>watch_minutes</code> column.</p></div></li>
+                      <li><span class="step-number">10</span><div><strong>Validate written business insights</strong><p>Compare narrative markdown claims with calculated table outputs before presenting them; several of the notebook's written counts do not match its CSV-derived results.</p></div></li>
+                    </ol>
+                  </section>
+
+                  <section class="report-card" aria-labelledby="bingeplay-details-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon details-icon" aria-hidden="true">⌕</span>
+                      <div>
+                        <span class="report-eyebrow">DATA · EDA · VALIDATION</span>
+                        <h3 id="bingeplay-details-heading">Project Details</h3>
+                      </div>
+                    </div>
+                    <h4>Dataset scope</h4>
+                    <ul>
+                      <li>Users: 1,000 rows × 6 columns; Subscriptions: 1,000 × 7; Shows: 100 × 8.</li>
+                      <li>Watch Sessions: 1,000 rows × 7 columns; Ratings: 1,000 × 5.</li>
+                      <li>The notebook loads <code>users.csv</code>, <code>subscriptions.csv</code>, <code>shows.csv</code>, <code>watch_sessions.csv</code>, and <code>ratings.csv</code>; these CSV files are not included with the notebook asset.</li>
+                    </ul>
+
+                    <h4>CSV-derived findings</h4>
+                    <p>Saved outputs count 335 users aged 25–34 (the largest age group), 611 Basic / 258 Premium / 131 Family subscription rows, and 25 Drama / 21 Thriller / 14 Romance titles at the top of the category counts. Mumbai is the most represented city with 197 users, followed by Bengaluru (180) and Delhi (160). Watch duration ranges from 1 to 155 minutes with a mean of 30.56 minutes.</p>
+
+                    <h4>Data quality</h4>
+                    <p>The initial audit reports zero duplicate rows in all five datasets. Subscriptions contains 516 missing <code>end_date</code> values; the other four datasets have no missing cells in the saved output. The notebook drops duplicates but does not impute or otherwise resolve those missing end dates.</p>
+
+                    <h4>Important validation caveat</h4>
+                    <p>Several business claims appear only as static markdown, not as executed analysis, and conflict with the saved CSV results. For example, the narrative states 1,021 users aged 25–34 although the Users table has 1,000 rows and its calculated age-group count is 335; it states 2,747 Basic subscriptions although the Subscriptions table has 1,000 rows and the calculated Basic count is 611. It also describes over 100,000 sessions although the loaded Watch Sessions table contains 1,000 rows. Treat the revenue, signup, device, completion, and conflicting narrative totals as unverified until reconciled with their source data.</p>
+
+                    <h4>Reproduction note</h4>
+                    <p>Place the five expected CSV files in the notebook's <code>/content</code> directory and run the analysis cells in order. The notebook installs <code>mysql-connector-python</code> but does not import or use it in the analysis code shown.</p>
+                  </section>
+
+                  <section class="report-card libraries-card" aria-labelledby="bingeplay-libraries-heading">
+                    <div class="report-card-heading">
+                      <span class="report-card-icon libraries-icon" aria-hidden="true">&lt;/&gt;</span>
+                      <div>
+                        <span class="report-eyebrow">GOOGLE COLAB NOTEBOOK</span>
+                        <h3 id="bingeplay-libraries-heading">Libraries Imported in Colab</h3>
+                      </div>
+                    </div>
+                    <p>Libraries imported or installed by the notebook.</p>
+                    <div class="library-groups">
+                      <div class="library-group"><h4>Data and numerical analysis</h4><div class="library-tags"><span>pandas (pd)</span><span>NumPy (np)</span></div></div>
+                      <div class="library-group"><h4>Visualization</h4><div class="library-tags"><span>Matplotlib.pyplot (plt)</span></div></div>
+                      <div class="library-group"><h4>Installed but unused in analysis code</h4><div class="library-tags"><span>mysql-connector-python</span></div></div>
+                    </div>
+                  </section>
+                </section>
+
+                <div class="project-actions">
+                  <a
+                    class="download-notebook"
+                    href="assets/BingePlay_Streaming_Analytics_EDA.ipynb"
+                    download="BingePlay_Streaming_Analytics_EDA.ipynb"
+                  >
+                    Download .ipynb
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-empty-state" id="software-projects" data-project-category="software" hidden>
+              <span class="empty-project-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h2>No projects added yet</h2>
+              <p>No Software Development projects are currently listed. Ready to add your personal projects anytime.</p>
+            </article>
+          </div>
+        </section>
+
+        <dialog class="chart-lightbox" id="chart-lightbox" aria-labelledby="chart-lightbox-caption">
+          <div class="chart-lightbox-header">
+            <p id="chart-lightbox-caption"></p>
+            <button class="chart-lightbox-close" type="button" aria-label="Close enlarged graph" autofocus>
+              &times;
+            </button>
+          </div>
+          <img class="chart-lightbox-image" id="chart-lightbox-image" alt="" />
+        </dialog>
+
+        <section class="skills-panel" id="skills" data-reveal>
+          <div class="skills-heading">
+            <div>
+              <div class="section-label">TECHNICAL SKILLS</div>
+              <h2>Skills &amp; Technologies</h2>
+            </div>
+            <label class="skill-search">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Search skills</span>
+              <input id="skill-search" type="search" placeholder="Search skill (e.g. Pandas, Java)..." />
+            </label>
+          </div>
+
+          <div class="skill-filters" role="group" aria-label="Filter skills by category">
+            <button class="skill-filter is-active" type="button" data-category="all" aria-pressed="true">All</button>
+            <button class="skill-filter" type="button" data-category="data-analytics" aria-pressed="false">Data Analytics</button>
+            <button class="skill-filter" type="button" data-category="programming" aria-pressed="false">Programming</button>
+            <button class="skill-filter" type="button" data-category="web-development" aria-pressed="false">Web Development</button>
+            <button class="skill-filter" type="button" data-category="databases" aria-pressed="false">Databases</button>
+            <button class="skill-filter" type="button" data-category="core-cs" aria-pressed="false">Core CS</button>
+            <button class="skill-filter" type="button" data-category="tools" aria-pressed="false">Tools</button>
+          </div>
+
+          <div class="skill-grid" id="skill-grid" aria-live="polite">
+            <article class="skill-card" data-skill-card data-category="web-development" data-name="HTML">
+              <div class="skill-card-heading"><h3>HTML</h3><span class="skill-level">Proficient</span></div>
+              <p>Semantic markup, accessible layout structure &amp; responsive web elements</p>
+              <div class="skill-category">Web Development</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="web-development" data-name="CSS">
+              <div class="skill-card-heading"><h3>CSS</h3><span class="skill-level">Proficient</span></div>
+              <p>Responsive design, Flexbox, CSS Grid &amp; styling animations</p>
+              <div class="skill-category">Web Development</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="web-development" data-name="Bootstrap">
+              <div class="skill-card-heading"><h3>Bootstrap</h3><span class="skill-level">Proficient</span></div>
+              <p>Rapid responsive UI styling, responsive grid system &amp; components</p>
+              <div class="skill-category">Web Development</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="web-development" data-name="JavaScript">
+              <div class="skill-card-heading"><h3>JavaScript</h3><span class="skill-level">Proficient</span></div>
+              <p>Dynamic DOM manipulation, asynchronous ES6+ syntax &amp; event handlers</p>
+              <div class="skill-category">Web Development</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="web-development" data-name="React JS">
+              <div class="skill-card-heading"><h3>React JS</h3><span class="skill-level">Proficient</span></div>
+              <p>Component architectures, state management &amp; reusable UI hooks</p>
+              <div class="skill-category">Web Development</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="web-development" data-name="Node JS">
+              <div class="skill-card-heading"><h3>Node JS</h3><span class="skill-level">Proficient</span></div>
+              <p>Server-side runtime, modular backend logic &amp; HTTP APIs</p>
+              <div class="skill-category">Web Development</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="databases" data-name="SQL Plus">
+              <div class="skill-card-heading"><h3>SQL*Plus</h3><span class="skill-level advanced">Advanced</span></div>
+              <p>Command-line SQL environment, script execution, queries &amp; reporting</p>
+              <div class="skill-category">Databases</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="databases" data-name="MySQL">
+              <div class="skill-card-heading"><h3>MySQL</h3><span class="skill-level">Proficient</span></div>
+              <p>Relational table design, JOIN queries, indexing &amp; ACID transactions</p>
+              <div class="skill-category">Databases</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="databases" data-name="MongoDB">
+              <div class="skill-card-heading"><h3>MongoDB</h3><span class="skill-level">Proficient</span></div>
+              <p>NoSQL document storage, flexible BSON/JSON schemas &amp; collections</p>
+              <div class="skill-category">Databases</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="programming" data-name="Python">
+              <div class="skill-card-heading"><h3>Python</h3><span class="skill-level advanced">Advanced</span></div>
+              <p>Advanced programming, data analytics, automated scripts &amp; algorithms</p>
+              <div class="skill-category">Programming</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="programming" data-name="Java">
+              <div class="skill-card-heading"><h3>Java</h3><span class="skill-level">Proficient</span></div>
+              <p>Object-oriented programming, collections framework &amp; robust logic</p>
+              <div class="skill-category">Programming</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="programming" data-name="C language">
+              <div class="skill-card-heading"><h3>C language</h3><span class="skill-level">Proficient</span></div>
+              <p>Structured programming, pointers, low-level memory &amp; fundamentals</p>
+              <div class="skill-category">Programming</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="core-cs" data-name="DSA">
+              <div class="skill-card-heading"><h3>DSA</h3><span class="skill-level">Proficient</span></div>
+              <p>Data structures &amp; algorithmic problem solving with time/space complexity</p>
+              <div class="skill-category">Core CS</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="core-cs" data-name="Object Oriented Programming">
+              <div class="skill-card-heading"><h3>Object Oriented Programming</h3><span class="skill-level">Proficient</span></div>
+              <p>Classes, object inheritance, polymorphism, encapsulation &amp; dunder methods</p>
+              <div class="skill-category">Core CS</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="core-cs" data-name="OOP Design">
+              <div class="skill-card-heading"><h3>OOP Design</h3><span class="skill-level">Proficient</span></div>
+              <p>Class design, interfaces, abstract classes &amp; design patterns</p>
+              <div class="skill-category">Core CS</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Power BI">
+              <div class="skill-card-heading"><h3>Power BI</h3><span class="skill-level advanced">Advanced</span></div>
+              <p>Interactive visual dashboards, DAX queries, KPIs &amp; business reports</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Microsoft Excel">
+              <div class="skill-card-heading"><h3>Microsoft Excel</h3><span class="skill-level advanced">Advanced</span></div>
+              <p>Advanced formulas, Pivot tables, VLOOKUP/XLOOKUP &amp; analytical modeling</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Pandas">
+              <div class="skill-card-heading"><h3>Pandas</h3><span class="skill-level">Proficient</span></div>
+              <p>Dataframe manipulation, data wrangling, cleaning &amp; transformations</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="NumPy">
+              <div class="skill-card-heading"><h3>NumPy</h3><span class="skill-level">Proficient</span></div>
+              <p>Numerical array processing, vectorized computations &amp; mathematical operations</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="MATLAB">
+              <div class="skill-card-heading"><h3>MATLAB</h3><span class="skill-level">Proficient</span></div>
+              <p>Numerical computing, matrix calculations &amp; scientific algorithm modeling</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Matplotlib">
+              <div class="skill-card-heading"><h3>Matplotlib</h3><span class="skill-level">Proficient</span></div>
+              <p>2D data charting, distribution plots, histograms &amp; customizable figures</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Seaborn">
+              <div class="skill-card-heading"><h3>Seaborn</h3><span class="skill-level">Proficient</span></div>
+              <p>Statistical visualization, correlation heatmaps &amp; multi-variate plots</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Exploratory Data Analysis EDA">
+              <div class="skill-card-heading"><h3>Exploratory Data Analysis</h3><span class="skill-level">Proficient</span></div>
+              <p>Dataset auditing, missing value detection, summary statistics &amp; patterns</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="data-analytics" data-name="Data visualization">
+              <div class="skill-card-heading"><h3>Data visualization</h3><span class="skill-level">Proficient</span></div>
+              <p>Turning complex data into clear visual findings &amp; charts</p>
+              <div class="skill-category">Data Analytics</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="tools" data-name="Microsoft Word">
+              <div class="skill-card-heading"><h3>Microsoft Word</h3><span class="skill-level advanced">Advanced</span></div>
+              <p>Professional documentation, technical writing, styling &amp; structured reports</p>
+              <div class="skill-category">Tools</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="tools" data-name="Jupyter Notebook">
+              <div class="skill-card-heading"><h3>Jupyter Notebook</h3><span class="skill-level">Proficient</span></div>
+              <p>Interactive computational notebook for data experiments &amp; documentation</p>
+              <div class="skill-category">Tools</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="tools" data-name="Git">
+              <div class="skill-card-heading"><h3>Git</h3><span class="skill-level">Proficient</span></div>
+              <p>Version control, branching, merging &amp; collaborative source management</p>
+              <div class="skill-category">Tools</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="tools" data-name="GitHub">
+              <div class="skill-card-heading"><h3>GitHub</h3><span class="skill-level">Proficient</span></div>
+              <p>Repository management, pull requests, issues &amp; project collaboration</p>
+              <div class="skill-category">Tools</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="tools" data-name="RStudio">
+              <div class="skill-card-heading"><h3>RStudio</h3><span class="skill-level">Proficient</span></div>
+              <p>Statistical computing environment, data modeling &amp; script workflows</p>
+              <div class="skill-category">Tools</div>
+            </article>
+            <article class="skill-card" data-skill-card data-category="tools" data-name="Google Colab">
+              <div class="skill-card-heading"><h3>Google Colab</h3><span class="skill-level">Proficient</span></div>
+              <p>Cloud interactive notebook platform with GPU acceleration for workflows</p>
+              <div class="skill-category">Tools</div>
+            </article>
+          </div>
+          <p class="skill-empty" id="skill-empty" hidden>No skills match your search.</p>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="profile-section">
+          <div class="section-label">PROFILES &amp; CODING HANDLES</div>
+          <div class="profile-grid">
+            <a
+              class="profile-card"
+              href="https://github.com/Udaysai18"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile: Udaysai18"
+            >
+              <span class="profile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.47-.28-5.07-1.23-5.07-5.48 0-1.21.43-2.2 1.14-2.97-.12-.28-.49-1.41.11-2.94 0 0 .93-.3 3.05 1.13a10.6 10.6 0 0 1 5.56 0c2.12-1.43 3.05-1.13 3.05-1.13.6 1.53.23 2.66.11 2.94.71.77 1.14 1.76 1.14 2.97 0 4.26-2.6 5.2-5.08 5.47.4.35.75 1.02.75 2.06V22c0 .29.2.63.76.52A11.1 11.1 0 0 0 12 .9Z" />
+                </svg>
+              </span>
+              <span class="profile-copy"><strong>GitHub</strong><span>Udaysai18</span></span>
+              <span class="external-icon" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              class="profile-card"
+              href="https://www.linkedin.com/in/uday-sai-846280381/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile: uday-sai"
+            >
+              <span class="profile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.98V9.4h2.95v9.5ZM6.45 8.1a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.47 10.8h-2.94v-4.62c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.78 1.2-1.78 2.44v4.7H9.72V9.4h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.98 0 3.56 1.96 3.56 4.5v5.22Z" />
+                </svg>
+              </span>
+              <span class="profile-copy"><strong>LinkedIn</strong><span>uday-sai</span></span>
+              <span class="external-icon" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              class="profile-card"
+              href="https://leetcode.com/u/Crazyuday18/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LeetCode profile: Crazyuday18"
+            >
+              <span class="profile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="m8.3 16.7-4.1-4.1 4.1-4.1M15.7 7.3l4.1 4.1-4.1 4.1M14 5l-4 14" />
+                </svg>
+              </span>
+              <span class="profile-copy"><strong>LeetCode</strong><span>Crazyuday18</span></span>
+              <span class="external-icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-identity">
+            <div class="brand footer-brand">Uday Sai Anichinni<span class="dot">.</span></div>
+            <span class="footer-separator">·</span>
+            <p>Computer Science Student <span>•</span> Software Developer <span>•</span> Data Analyst</p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#about">About Myself</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+          </nav>
+
+          <span class="copyright">© 2026</span>
+          <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+        </div>
+
+        <div class="footer-contact-links" aria-label="Contact details">
+          <div class="footer-links">
+            <a href="mailto:udaysaianichinni@gmail.com">udaysaianichinni@gmail.com</a>
+            <a href="tel:+917893842903">7893842903</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js?v=9"></script>
+  </body>
+</html>

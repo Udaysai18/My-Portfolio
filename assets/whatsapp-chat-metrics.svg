@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="164" viewBox="0 0 720 164" role="img" aria-labelledby="title desc">
+  <title id="title">WhatsApp chat analysis metrics</title>
+  <desc id="desc">Metric categories computed from the supplied chat export: parsed message volume, participant message counts and shares, and message word-count summary. No example values are included.</desc>
+  <rect width="720" height="164" fill="#0b1521"/>
+  <text x="22" y="24" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="20" font-weight="700">Conversational EDA metrics</text>
+  <text x="22" y="43" fill="#9aabbb" font-family="Arial, sans-serif" font-size="11">Computed at runtime from the supplied chat export · no sample results shown</text>
+  <rect x="22" y="56" width="211" height="80" rx="10" fill="#102638" stroke="#37d7c0" stroke-opacity=".42"/>
+  <circle cx="43" cy="78" r="11" fill="#37d7c0" fill-opacity=".16"/>
+  <text x="43" y="82" text-anchor="middle" fill="#37d7c0" font-family="Arial, sans-serif" font-size="10" font-weight="700">1</text>
+  <text x="62" y="82" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="13" font-weight="700">Conversation volume</text>
+  <text x="36" y="106" fill="#b9c8d5" font-family="Arial, sans-serif" font-size="11">Total parsed messages</text>
+  <text x="36" y="123" fill="#91a4b7" font-family="Arial, sans-serif" font-size="10">Count of accepted chat lines</text>
+  <rect x="254" y="56" width="211" height="80" rx="10" fill="#211b35" stroke="#a884ff" stroke-opacity=".45"/>
+  <circle cx="275" cy="78" r="11" fill="#a884ff" fill-opacity=".18"/>
+  <text x="275" y="82" text-anchor="middle" fill="#bba5ff" font-family="Arial, sans-serif" font-size="10" font-weight="700">2</text>
+  <text x="294" y="82" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="13" font-weight="700">Participant activity</text>
+  <text x="268" y="106" fill="#b9c8d5" font-family="Arial, sans-serif" font-size="11">Per-sender message counts</text>
+  <text x="268" y="123" fill="#91a4b7" font-family="Arial, sans-serif" font-size="10">Share of the total conversation</text>
+  <rect x="486" y="56" width="212" height="80" rx="10" fill="#17283a" stroke="#55b5e7" stroke-opacity=".45"/>
+  <circle cx="507" cy="78" r="11" fill="#55b5e7" fill-opacity=".16"/>
+  <text x="507" y="82" text-anchor="middle" fill="#75d3ff" font-family="Arial, sans-serif" font-size="10" font-weight="700">3</text>
+  <text x="526" y="82" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="13" font-weight="700">Message length</text>
+  <text x="500" y="106" fill="#b9c8d5" font-family="Arial, sans-serif" font-size="11">Average · median · maximum</text>
+  <text x="500" y="123" fill="#91a4b7" font-family="Arial, sans-serif" font-size="10">Words per parsed message</text>
+  <text x="22" y="153" fill="#ffd08a" font-family="Arial, sans-serif" font-size="10">Actual metrics depend on the user's file; no chat content or fixed participant values are included.</text>
+</svg>

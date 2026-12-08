@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Dataset scope described by the notebook</title>
+  <desc id="desc">The notebook describes 1,000 verified technology professionals across 36 companies. The underlying CSV was not included.</desc>
+  <rect width="720" height="400" fill="#0b1521"/>
+  <text x="36" y="48" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="22" font-weight="700">Dataset scope</text>
+  <text x="36" y="74" fill="#9aabbb" font-family="Arial, sans-serif" font-size="13">As described in the notebook introduction</text>
+  <rect x="36" y="112" width="310" height="150" rx="16" fill="#102638" stroke="#37d7c0" stroke-opacity=".45"/>
+  <text x="62" y="158" fill="#37d7c0" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">TECH PROFESSIONALS</text>
+  <text x="62" y="222" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="54" font-weight="700">1,000</text>
+  <rect x="374" y="112" width="310" height="150" rx="16" fill="#211b35" stroke="#a884ff" stroke-opacity=".5"/>
+  <text x="400" y="158" fill="#bba5ff" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">COMPANIES</text>
+  <text x="400" y="222" fill="#f3f7fb" font-family="Arial, sans-serif" font-size="54" font-weight="700">36</text>
+  <rect x="36" y="292" width="648" height="62" rx="12" fill="#2c2418" stroke="#ffba49" stroke-opacity=".38"/>
+  <text x="58" y="318" fill="#ffd08a" font-family="Arial, sans-serif" font-size="14" font-weight="700">Reproduction note</text>
+  <text x="58" y="340" fill="#c9bda9" font-family="Arial, sans-serif" font-size="12">The source CSV is not bundled with the downloadable notebook.</text>
+</svg>

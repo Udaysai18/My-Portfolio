@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img"><rect width="800" height="620" fill="#fff"/>
+<text x="400" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#172033">RedFlag · Reported Pattern Counts</text>
+<text x="400" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#5b6472">Reported RedFlag notebook summary · flagged instances, not confirmed fraud</text>
+<text x="270" y="82" font-family="Arial,sans-serif" font-size="11" fill="#667085">P1–P12 patterns</text>
+<text x="258" y="121.611666666667" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P1 · Velocity fraud</text>
+<rect x="270" y="104.066666666667" width="11.875" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="289.875" y="121.611666666667" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">2</text>
+<text x="258" y="161.945" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P2 · Round-amount clustering</text>
+<text x="278" y="161.945" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">0</text>
+<text x="258" y="202.278333333333" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P3 · Card testing</text>
+<rect x="270" y="184.733333333333" width="5.9375" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="283.9375" y="202.278333333333" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">1</text>
+<text x="258" y="242.611666666667" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P4 · Failed then succeeded</text>
+<rect x="270" y="225.066666666667" width="148.4375" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="426.4375" y="242.611666666667" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">25</text>
+<text x="258" y="282.945" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P5 · Odd-hour concentration</text>
+<rect x="270" y="265.4" width="118.75" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="396.75" y="282.945" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">20</text>
+<text x="258" y="323.278333333333" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P6 · Mule accounts</text>
+<rect x="270" y="305.733333333333" width="178.125" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="456.125" y="323.278333333333" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">30</text>
+<text x="258" y="363.611666666667" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P7 · Refund abuse</text>
+<rect x="270" y="346.066666666667" width="142.5" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="420.5" y="363.611666666667" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">24</text>
+<text x="258" y="403.945" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P8 · Merchant collusion</text>
+<rect x="270" y="386.4" width="89.0625" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="367.0625" y="403.945" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">15</text>
+<text x="258" y="444.278333333333" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P9 · Just under threshold</text>
+<rect x="270" y="426.733333333333" width="118.75" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="396.75" y="444.278333333333" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">20</text>
+<text x="258" y="484.611666666667" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P10 · Dormant then active</text>
+<rect x="270" y="467.066666666667" width="154.375" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="432.375" y="484.611666666667" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">26</text>
+<text x="258" y="524.945" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P11 · Velocity spike</text>
+<rect x="270" y="507.4" width="17.8125" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="295.8125" y="524.945" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">3</text>
+<text x="258" y="565.278333333333" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#344054">P12 · Geographic impossibility</text>
+<rect x="270" y="547.733333333333" width="475" height="23.3933333333333" rx="5" fill="#e11d48"/>
+<text x="753" y="565.278333333333" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#263449">80</text>
+<line x1="270" y1="590" x2="745" y2="590" stroke="#d6dce5"/><text x="507.5" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#667085">Flagged instances reported in notebook</text></svg>
